@@ -1,0 +1,5 @@
+# Welcome to the k8s-practice wiki!
+
+This is prepared for practice of `CKAD` exam by [CNCF](https://www.cncf.io/)
+The Learning Path explains and demonstrates all examples 
+
